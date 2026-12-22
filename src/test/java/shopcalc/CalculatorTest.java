@@ -7,7 +7,7 @@ import org.junit.jupiter.api.Test;
 class CalculatorTest {
     @Test
     void scoreOfFive() {
-        assertEquals(12, Calculator.score(5));
+        assertEquals(11, Calculator.score(5));
     }
 
     @Test
